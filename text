@@ -1,0 +1,7 @@
+<code> npm init </code> Initialize npm project
+<code>npm install axios</code> Jasa he hm yah install kran gan teen changings
+hon geen. <code>node</code> node ka terminal bn jaya ga.
+<code> Ctr+C & phr Ctr+D</code>agr bahir ana ha to
+
+<code>npm i parcel -D</code> hm parcel ko dev dependencies man install krta han.
+<code>npx parcel index.html</code> parcel ko use kr kah server create krna ka tarika.
